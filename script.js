@@ -30,8 +30,8 @@ function connect(a, url, label) {
 }
 
 const icons = "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/";
-$("#skillList").innerHTML = [["HTML","html5"],["CSS","css3"],["JavaScript","javascript"],["PHP","php"],["Laravel","laravel"],["MySQL","mysql"],["Bootstrap","bootstrap"],["Git","git"],["GitHub","github"]]
-  .map(([name, id]) => `<div><img src="${icons}${id}/${id}-original.svg" alt="" ${id === "github" ? 'style="filter:invert(1)"' : ""}>${name}</div>`).join("");
+$("#skillList").innerHTML = [["HTML","html5"],["CSS","css3"],["JavaScript","javascript"],["PHP","php"],["Laravel","laravel"],["MySQL","mysql"],["Bootstrap","bootstrap"],["Git","git"],["GitHub","github"],["Next.js","nextjs"],["Go","go"],["Rust","rust"]]
+  .map(([name, id]) => `<div><img src="${icons}${id}/${id}-original.svg" alt="" ${["github","nextjs","rust"].includes(id) ? 'style="filter:invert(1)"' : ""}>${name}</div>`).join("");
 
 PROJECTS.forEach(([title, text, img, tags, github, demo]) => {
   const el = document.createElement("article");
