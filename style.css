@@ -95,3 +95,6 @@ footer{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-
   .photo .script{right:0}
 }
 @media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.skills{grid-template-columns:repeat(auto-fill,minmax(100px,1fr))}
+.skills h4{grid-column:1/-1;color:var(--neon);margin-top:8px}
